@@ -4,7 +4,7 @@
 (function () {
   // ===== AJUSTES: cambia estos valores a tu gusto =====
   var CONFIG = {
-    opacity: 0.14,       // fuerza del grano, de 0 a 1
+    opacity: 0.25,       // fuerza del grano, de 0 a 1
     size: 1,             // tamaño de cada grano en píxeles
     fps: 8,             // veces por segundo que cambia el grano (0 = quieto)
     blendMode: 'overlay',// normal, overlay, soft-light, multiply, screen, difference
