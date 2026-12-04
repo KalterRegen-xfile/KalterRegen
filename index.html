@@ -22,7 +22,6 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--nacht);color:var(--ceniza);font:1.125rem/1.75 var(--body)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:var(--ceniza);text-decoration-color:var(--brasa);text-underline-offset:.25em}
 a:hover{color:var(--brasa)}
@@ -323,5 +322,6 @@ document.getElementById('year').textContent=new Date().getFullYear();
   document.getElementById('gate-on').focus();
 })();
 </script>
+<script src="noise.js" defer></script>
 </body>
 </html>
