@@ -6,11 +6,11 @@
   var CONFIG = {
     opacity: 0.14,       // fuerza del grano, de 0 a 1
     size: 1,             // tamaño de cada grano en píxeles
-    fps: 12,             // veces por segundo que cambia el grano (0 = quieto)
+    fps: 8,             // veces por segundo que cambia el grano (0 = quieto)
     blendMode: 'overlay',// normal, overlay, soft-light, multiply, screen, difference
     contrast: 0.6,       // 0 = grano fino y suave, 1 = grano duro
     colored: false,      // true = grano de colores
-    dust: 0.25,          // motas y pelos de polvo, de 0 a 1
+    dust: 0.1,          // motas y pelos de polvo, de 0 a 1
     scratches: 0.12,     // rayones verticales, de 0 a 1
     scanlines: 0,        // líneas horizontales de pantalla antigua, de 0 a 1
     flicker: 0.2,        // parpadeo del grano, de 0 a 1
