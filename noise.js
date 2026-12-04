@@ -10,7 +10,7 @@
     blendMode: 'overlay',// normal, overlay, soft-light, multiply, screen, difference
     contrast: 0.6,       // 0 = grano fino y suave, 1 = grano duro
     colored: false,      // true = grano de colores
-    dust: 0.1,          // motas y pelos de polvo, de 0 a 1
+    dust: 0,          // motas y pelos de polvo, de 0 a 1
     scratches: 0.12,     // rayones verticales, de 0 a 1
     scanlines: 0,        // líneas horizontales de pantalla antigua, de 0 a 1
     flicker: 0.2,        // parpadeo del grano, de 0 a 1
